@@ -1,11 +1,9 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "shipbook": {
-      "type": "http",
-      "url": "https://api.shipbook.io/mcp",
-      "auth": {
-        "CLIENT_ID": "a1db8df5-ceb5-4013-8c35-af9e457c69b5"
-      }
+      "type": "streamable-http",
+      "url": "https://api.shipbook.io/mcp"
     }
   }
 }
