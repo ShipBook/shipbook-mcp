@@ -200,6 +200,11 @@ For MCP clients that don't support OAuth, you can use an API key from the [Authe
 - [Shipbook MCP Documentation](https://www.shipbook.io/docs/mcp)
 - [Shipbook Website](https://shipbook.io)
 
+## Support and Privacy
+
+- Support: [support@shipbook.io](mailto:support@shipbook.io)
+- [Privacy Policy](https://www.shipbook.io/shipbook-privacy-policy)
+
 ## License
 
 MIT
