@@ -13,7 +13,6 @@ Works with any MCP-compatible AI assistant:
 - [Claude.ai](#claudeai)
 - [VS Code (Copilot)](#vs-code-copilot)
 - [Copilot CLI](#copilot-cli)
-- [Kiro](#kiro)
 - [Codex](#codex)
 - [Google Antigravity](#google-antigravity)
 - [Windsurf](#windsurf)
@@ -34,7 +33,7 @@ Works with any MCP-compatible AI assistant:
 
 ## AI Skills
 
-Pre-built investigation and integration workflows for Claude Code, GitHub Copilot, Kiro and Cursor. In Cursor, the Marketplace plugin installs the MCP server only; [add the skills](#cursor-with-skills) from this repository.
+Pre-built investigation and integration workflows for Claude Code, GitHub Copilot and Cursor. In Cursor, the Marketplace plugin installs the MCP server only; [add the skills](#cursor-with-skills) from this repository.
 
 | Skill | Description |
 |-------|-------------|
@@ -110,10 +109,6 @@ Install this repository as a plugin to get the MCP server and the AI skills:
 ```terminal
 copilot plugin install ShipBook/shipbook-mcp
 ```
-
-### Kiro
-
-Install this repository as a power to get the MCP server and the AI skills: open the Powers panel, choose **Add Custom Power** → **Import power from a repository URL**, and enter `https://github.com/ShipBook/shipbook-mcp`.
 
 ### Codex
 
