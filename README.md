@@ -32,7 +32,7 @@ Works with any MCP-compatible AI assistant:
 
 ## AI Skills
 
-Pre-built investigation and integration workflows (available in Cursor and Claude Code):
+Pre-built investigation and integration workflows for Claude Code and Cursor. In Cursor, the Marketplace plugin installs the MCP server only; [add the skills](#cursor-with-skills) from this repository.
 
 | Skill | Description |
 |-------|-------------|
@@ -46,8 +46,8 @@ Pre-built investigation and integration workflows (available in Cursor and Claud
 
 ### Cursor
 
-**From Cursor Marketplace:**
-Search for "Shipbook" in the Cursor marketplace and click Install.
+**From the Cursor Marketplace:**
+Open [Shipbook in the Cursor Marketplace](https://cursor.com/marketplace/shipbook) and add it to Cursor, or run `/add-plugin shipbook` in the Cursor chat. Then log in to Shipbook when Cursor asks you to. This installs the MCP server.
 
 **One-Click Install:**
 
@@ -69,6 +69,16 @@ Open Cursor Settings → Tools & MCP → Add MCP server:
   }
 }
 ```
+
+#### Cursor with skills
+
+To get the AI skills together with the MCP server, use this repository as a local plugin instead of the Marketplace one:
+
+```terminal
+git clone https://github.com/ShipBook/shipbook-mcp.git ~/.cursor/plugins/local/shipbook
+```
+
+Then run **Developer: Reload Window** from the Command Palette.
 
 ### Claude Code
 
