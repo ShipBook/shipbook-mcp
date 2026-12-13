@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shipbook",
+  "version": "1.1.0",
+  "description": "Investigate app issues with real logs from Shipbook. Search logs by user, device, session or code location, read grouped errors and alerts, and check release health. Includes the hosted Shipbook MCP server with OAuth sign-in, and skills for installing the SDK, tracing a user's session and auditing logs for personal data. Requires a Shipbook account.",
+  "author": {
+    "name": "Shipbook",
+    "email": "support@shipbook.io",
+    "url": "https://www.shipbook.io"
+  },
+  "homepage": "https://www.shipbook.io/docs/mcp",
+  "repository": "https://github.com/ShipBook/shipbook-mcp",
+  "license": "MIT",
+  "keywords": [
+    "shipbook",
+    "loglytics",
+    "logs",
+    "logging",
+    "remote-logging",
+    "log-management",
+    "error-tracking",
+    "crash-reporting",
+    "observability",
+    "debugging"
+  ]
+}
