@@ -49,12 +49,6 @@ Pre-built investigation and integration workflows for Claude Code and Cursor. In
 **From the Cursor Marketplace:**
 Open [Shipbook in the Cursor Marketplace](https://cursor.com/marketplace/shipbook) and add it to Cursor, or run `/add-plugin shipbook` in the Cursor chat. Then log in to Shipbook when Cursor asks you to. This installs the MCP server.
 
-**One-Click Install:**
-
-<a href="cursor://anysphere.cursor-deeplink/mcp/install?name=shipbook&config=eyJ1cmwiOiJodHRwczovL2FwaS5zaGlwYm9vay5pby9tY3AiLCJhdXRoIjp7IkNMSUVOVF9JRCI6ImExZGI4ZGY1LWNlYjUtNDAxMy04YzM1LWFmOWU0NTdjNjliNSJ9fQ">
-  <img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Install Shipbook MCP in Cursor" height="32" />
-</a>
-
 **Manual Configuration:**
 Open Cursor Settings → Tools & MCP → Add MCP server:
 ```json
