@@ -29,7 +29,7 @@ Add the package dependency `https://github.com/ShipBook/ShipBookSDK-iOS.git` via
 **Android (Gradle):**
 Add to `build.gradle` dependencies:
 ```
-implementation 'io.shipbook:shipbooksdk:1.+'
+implementation 'io.shipbook:shipbooksdk:2.+'
 ```
 
 **Flutter:**
@@ -158,13 +158,13 @@ ShipBook.addWrapperClass(MyLogger::class.java.name)
 // iOS — create a wrapper function for each severity level (e, w, i, d, v),
 // passing the caller's file/function/line so Shipbook shows the correct source location
 func e(_ msg: String, tag: String? = nil, function: String = #function, file: String = #file, line: Int = #line) {
-    log.e(msg: msg, tag: tag, function: function, file: file, line: line)
+    Log.e(msg, tag: tag, function: function, file: file, line: line)
 }
 func w(_ msg: String, tag: String? = nil, function: String = #function, file: String = #file, line: Int = #line) {
-    log.w(msg: msg, tag: tag, function: function, file: file, line: line)
+    Log.w(msg, tag: tag, function: function, file: file, line: line)
 }
 func i(_ msg: String, tag: String? = nil, function: String = #function, file: String = #file, line: Int = #line) {
-    log.i(msg: msg, tag: tag, function: function, file: file, line: line)
+    Log.i(msg, tag: tag, function: function, file: file, line: line)
 }
 // ... same pattern for d() and v()
 ```
@@ -190,7 +190,7 @@ If found, modify the `start()` call to pass the session URL to Crashlytics:
 
 **Swift:**
 ```swift
-ShipBook.start("APP_ID", appKey:"APP_KEY") { (sessionUrl: String) -> () in
+ShipBook.start(appId:"APP_ID", appKey:"APP_KEY") { (sessionUrl: String) -> () in
     Crashlytics.crashlytics().setCustomValue(sessionUrl, forKey: "ShipbookSession")
 }
 ```
