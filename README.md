@@ -11,6 +11,7 @@ Works with any MCP-compatible AI assistant:
 - [Cursor](#cursor)
 - [Claude Code](#claude-code)
 - [Claude.ai](#claudeai)
+- [ChatGPT](#chatgpt)
 - [VS Code (Copilot)](#vs-code-copilot)
 - [Copilot CLI](#copilot-cli)
 - [Codex](#codex)
@@ -33,7 +34,7 @@ Works with any MCP-compatible AI assistant:
 
 ## AI Skills
 
-Pre-built investigation and integration workflows for Claude Code, GitHub Copilot and Cursor. In Cursor, the Marketplace plugin installs the MCP server only; [add the skills](#cursor-with-skills) from this repository.
+Pre-built investigation and integration workflows for Claude Code, ChatGPT, Codex, GitHub Copilot and Cursor. In Cursor, the Marketplace plugin installs the MCP server only; [add the skills](#cursor-with-skills) from this repository.
 
 | Skill | Description |
 |-------|-------------|
@@ -92,6 +93,13 @@ Shipbook is listed in Claude's connector directory. It works in Claude on the we
 
 On a Claude Team or Enterprise plan, an Owner may need to allow the connector first. You can also add it as a custom connector with `https://api.shipbook.io/mcp`.
 
+### ChatGPT
+
+Shipbook is listed in ChatGPT's plugin directory. The plugin installs the MCP server and the AI skills.
+
+1. Open [Shipbook in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b0546bbb38081919a398dde9d39d20d), or in ChatGPT open **Plugins** and search for **Shipbook**
+2. Click **Connect** — you'll be redirected to Shipbook to log in and authorize access
+
 ### VS Code (Copilot)
 
 **One-Click Install:**
@@ -112,6 +120,10 @@ copilot plugin install ShipBook/shipbook-mcp
 
 ### Codex
 
+**Plugin (ChatGPT desktop app and Codex CLI):**
+ChatGPT and Codex share one plugin directory, so you can install [the same Shipbook plugin](https://chatgpt.com/plugins/plugin_asdk_app_6b0546bbb38081919a398dde9d39d20d) in Codex. The Codex IDE extension doesn't support plugins; use the manual configuration there.
+
+**Manual Configuration:**
 Add to `~/.codex/config.toml`:
 ```toml
 [mcp_servers.shipbook]
